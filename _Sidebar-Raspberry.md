@@ -1,3 +1,3 @@
-[[Raspberry]]
-    [[Software]]
-        [[Status Check]]
+#[[Raspberry]]  
+##[[Software]]  
+###[[Status Check]]  
