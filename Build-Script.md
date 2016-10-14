@@ -16,7 +16,32 @@ Also built (and flashed to the Arduino) is the Arduino's .ino file and all the f
 + *../Arduino/main.ino*
 
 ##How does it do that?
-First of all, it checks for all the required software and if it isn't installed, it checks if it has root privileges and if it does, it tries to install the software:
+First of all, it gets all the parameters the script was executed with.
+```bash
+instl="0"
+bld="0"
+arguments=( "$@" )
+containsArgument () {
+    local arg="$1"
+    if [[ " ${arguments[@]} " =~ " $arg " ]]; then
+        return 0
+    else
+        return 1
+    fi
+}
+if containsArgument "--install" || containsArgument "-i" ;then
+    $inst="1"
+else if containsArgument "--build" || containsArgument "-b" ;then
+    $bld="1"
+else if ...
+
+else
+    echo "Incorrect syntax, correct syntax is ..."	
+fi
+
+```
+
+Then it checks for all the required software and if it isn't installed, it checks if it has root privileges and if it does, it tries to install the software:
 
 ```bash
 required=(python3 arduino arduino-core)
