@@ -9,4 +9,4 @@ On the Raspberry, there is a script placed in */home/pi/robesek/HW/Raspberry/sta
 + ...
 
 
-##How does
+##How does it work?
