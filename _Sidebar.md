@@ -3,9 +3,10 @@
 
 ##[[Raspberry Pi]]  
 + [[Raspberry Software]]  
-
++ [[Raspberry Modules]]
 ##[[Arduino]]
 + [[Arduino Software]]
-+ [[Connected modules]]
++ [[Arduino Modules]]
 
-##[[esp8266]]
+##[[Espsp8266]]
++ [[Esp Software]]
