@@ -1,5 +1,9 @@
 #Welcome to the **R.O.B.E.S.E.K.** wiki projekt!
 
+##Description of the Robot
+
+...
+
 ##List of contents
 1. [[HARDWARE]] used
 2. [[Raspberry Pi]] and everything about it
