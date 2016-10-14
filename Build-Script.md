@@ -24,13 +24,13 @@ echo "Checking for prerequisites"
 for i in "${required[@]}"
 do
 echo "Checking for $i"
-if ! hash $i 2>/dev/null; then
+if [ $(dpkg-query -W -f='${Status}' $i 2>/dev/null | grep -c "ok installed") -eq 0 ]; then
     echo "$i is not installed, attempting to install it now"
 	if [ "$(id -u)" != "0" ]; then
 	    echo "You are not root. Please run this script with "sudo" in front of it"
 	    exit 1
     fi
-	apt-get update && apt-get -y install $i
+    apt-get update && apt-get -y install $i
 fi
 done
 ```
