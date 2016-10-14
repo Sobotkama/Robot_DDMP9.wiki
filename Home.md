@@ -8,7 +8,8 @@
 1. [[HARDWARE]] used
 2. [[Raspberry Pi]] and everything about it
     1. [[Raspberry Software]] - Software on the Raspberry
-        1.  [[Status Check]] - A piece of software on the Pi that checks if everything is working
+        1. [[Status Check]] - A piece of software on the Pi that checks if everything is workingk
+		2. [[Build Script]] - A script that builds and (optionally) installs all the software onto the Raspberry and the Arduino
     2. [[Raspberry Peripheries]]
 3. [[Arduino]] and everything about it
     1. [[Arduino Software]] - All the code that is running on the Arduino
