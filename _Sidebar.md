@@ -2,7 +2,9 @@
 ##A list of used [[Hardware]]
 
 ##[[Raspberry Pi]]  
-###[[Raspberry Software]]  
++ [[Raspberry Software]]  
 
-##Arduino
-###[[Arduino Software]]
+##[[Arduino]]
++ [[Arduino Software]]
++ [[Connected modules]]
+##[[esp8266]]
