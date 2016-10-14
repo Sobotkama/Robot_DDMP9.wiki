@@ -2,4 +2,4 @@
 
 ##List of contents
 + [[HARDWARE]] used
-+    [[Raspberry Pi]] and everything about it
+ + [[Raspberry Pi]] and everything about it
