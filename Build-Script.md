@@ -9,6 +9,7 @@ This script builds all the python scripts to make their start time lower, and th
 
 So far, all the python scripts being built and installed are (their location is relative to the build.sh script) :
 + *status/status_check.py*
+
 ----
 
 Also built (and flashed to the Arduino) is the Arduino's .ino file and all the files included in it(again, location is relative to the build script):
