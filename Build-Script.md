@@ -12,7 +12,7 @@ So far, all the python scripts being built and installed are (their location is 
 
 ----
 
-Also built (and flashed to the Arduino) is the Arduino's .ino file and all the files included in it(again, location is relative to the build script):
+Also built (and flashed to the Arduino) is the Arduino's .ino file and all the files included in it (again, location is relative to the build script) are:
 +../Arduino/main.ino
 
 ##How does it do that?
