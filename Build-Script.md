@@ -29,14 +29,15 @@ containsArgument () {
         return 1
     fi
 }
-if containsArgument "--install" || containsArgument "-i" ;then
-    $inst="1"
-else if containsArgument "--build" || containsArgument "-b" ;then
-    $bld="1"
+if containsArgument "--install" || containsArgument "-i" ; then
+    inst="1"
+elif containsArgument "--build" || containsArgument "-b" ; then
+    bld="1"
 else if ...
 
 else
-    echo "Incorrect syntax, correct syntax is ..."	
+    echo "Incorrect syntax, correct syntax is ..."
+    exit 1	
 fi
 
 ```
