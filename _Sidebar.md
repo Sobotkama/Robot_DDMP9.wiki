@@ -1,4 +1,4 @@
-#Wiki's [[Home]]
+#Wiki's [Home](Home.md)
 ##A list of used [[Hardware]]
 
 ##[[Raspberry Pi]]  
