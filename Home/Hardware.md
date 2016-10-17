@@ -1,4 +1,4 @@
-﻿Základ hardware tvoří
+﻿#The basic hardware is
 
 * [Raspberry Pi 3](Raspberry Pi)
 * Raspberry cam2
