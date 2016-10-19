@@ -10,15 +10,15 @@ On the Raspberry, there is a script placed in */home/pi/RobotDDMP9/HW/Raspberry/
 
 ##How does it work?
 ###First, let's talk about some important variables.
-```python3
+```python
 ok = False
 ``` 
 This variable equals True or False, and tells us if anything went wrong duringg the checking process
-```python3
+```python
 ledPin = 11
 ``` 
 This defines the pin to which the LED is hooked up. The number will probably need to be replaced.
-```python3
+```python
 dirList = ['/sys/bus/w1/devices/28-xxxx', '/sys/bus/w1/devices/28-xxxx', '/sys/bus/w1/devices/28-xxxx', '/sys/bus/w1/devices/28-xxxx']
 ```
 This list contains the folders of the thermometers. those "xxxx"'s will need to be replaced with the serial numbers of the actually used thermometers.
@@ -29,7 +29,7 @@ Raspbian, with all the onewire stuff enabled, is nice enough to store all the da
 
 ###Onto the actual checking
 There is a `while True` loop that first sets `ok` to `True`, since nothing is wrong yet (hopefully), and than calls the
-```python3
+```python
 def checkTempSensors():
     for dir in dirList:
         if not os.path.isdir(dir):
@@ -38,14 +38,14 @@ def checkTempSensors():
 ```
 `checkTempSensors` function by `if checkTempSensors() == False:`.This function checks if all the temperature sensors' folders exist. If they don't, ok is set to False: `ok = False`
 
-```python3
+```python
 tmp = os.popen("ps -Af").read()
     if "msql" not in tmp[:]:
         ok = False
 ```
 This then checks if mySql server is running by the help of `ps`, and if it isn't, sets ok to false.
 
-```python3
+```python
 if ok == True:
         GPIO.output(ledPin,GPIO.HIGH)
     else:
